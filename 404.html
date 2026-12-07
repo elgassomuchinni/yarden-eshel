@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found · Yarden Eshel</title>
 <meta name="robots" content="noindex">
+<!-- Send the visitor home after 2 seconds. The visible link below is a fallback for browsers with scripts and meta-refresh turned off. The script below rewrites the redirect target for github.io's sub-folder. -->
+<meta http-equiv="refresh" content="2; url=/" id="refresh">
 <meta name="theme-color" content="#F0F0F0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23F5F2EE' text-anchor='middle'%3EYE%3C/text%3E%3C/svg%3E">
 <style>
@@ -33,7 +35,13 @@ a:hover{opacity:.72}
 // On github.io the site lives in a sub-folder (/yarden-eshel/). On a custom domain it lives at the root.
 (function () {
   var a = document.getElementById('home');
-  if (!/\.github\.io$/.test(location.hostname)) a.href = '/';
+  var r = document.getElementById('refresh');
+  if (!/\.github\.io$/.test(location.hostname)) {
+    a.href = '/';
+  } else {
+    // on github.io the home is in a sub-folder, so point the redirect there too
+    if (r) r.setAttribute('content', '2; url=/yarden-eshel/');
+  }
 })();
 </script>
 </body>

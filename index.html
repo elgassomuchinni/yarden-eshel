@@ -6,17 +6,36 @@
 <title>Yarden Eshel · Fashion Photography</title>
 <meta name="description" content="Yarden Eshel, fashion photographer in Israel. Campaigns, collections, and the days that matter.">
 <meta name="theme-color" content="#0A0A0A">
-<!-- Demo build: most portfolio images are placeholders, not Yarden's work. Keep this until her real photographs replace them. -->
-<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta property="og:title" content="Yarden Eshel · Fashion Photography">
 <meta property="og:description" content="Fashion photography in Israel. Campaigns, collections, and the days that matter.">
 <meta property="og:type" content="website">
-<!-- full web address of the site: if it moves to its own domain, change it here, in legal.html, legal-he.html and sitemap.xml -->
-<link rel="canonical" href="https://elgassomuchinni.github.io/yarden-eshel/">
-<meta property="og:url" content="https://elgassomuchinni.github.io/yarden-eshel/">
-<meta property="og:image" content="https://elgassomuchinni.github.io/yarden-eshel/assets/hero-green-1200.jpg">
+<!-- full web address of the site: if it moves to another domain, change it here, in legal.html, legal-he.html and sitemap.xml -->
+<link rel="canonical" href="https://yardeneshel.com/">
+<meta property="og:url" content="https://yardeneshel.com/">
+<meta property="og:image" content="https://yardeneshel.com/assets/hero-green-1200.jpg">
 <meta property="og:image:alt" content="Model in a sculpted cream satin jacket against a green backdrop, photographed by Yarden Eshel">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="Yarden Eshel">
+<meta property="og:locale" content="en_IL">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yarden Eshel",
+  "jobTitle": "Fashion photographer",
+  "url": "https://yardeneshel.com/",
+  "image": "https://yardeneshel.com/assets/hero-green-1200.jpg",
+  "address": { "@type": "PostalAddress", "addressCountry": "IL" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Yarden Eshel",
+  "url": "https://yardeneshel.com/"
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23F5F2EE' text-anchor='middle'%3EYE%3C/text%3E%3C/svg%3E">
 <!-- the typeface is served from this site (fonts/), so no visitor data goes to Google -->
 <link rel="preload" href="fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,7 +127,7 @@ a:hover{opacity:.72}
 /* a faint dark band at the top, so the menu and the kicker stay readable over light parts of the photo (accessibility: contrast) */
 #hero::before{content:"";position:absolute;left:0;right:0;top:0;height:200px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(10,10,10,.5) 0%,rgba(10,10,10,0) 100%)}
 #hero .kicker,#hero .settle{z-index:2}
-#hero h1{font-weight:300;font-size:92px;letter-spacing:-.02em;line-height:1.1;margin:0;text-shadow:0 2px 18px rgba(5,5,10,.5)}
+#hero .settle h1{font-weight:300;font-size:92px;letter-spacing:-.02em;line-height:1.1;margin:0;text-shadow:0 2px 18px rgba(5,5,10,.5)}
 #hero .settle p{font-size:17px;color:#EDE8E2;margin:14px 0 0;max-width:40ch;text-shadow:0 1px 8px rgba(5,5,10,.6)}
 
 /* ── portfolio ── */
@@ -222,7 +241,7 @@ footer .wash{position:absolute;inset:0;background:linear-gradient(180deg,#0A0A0A
   .dock .brand{display:none}
   #hero img{object-position:center 30%}
   #hero .settle{padding-bottom:48px}
-  #hero h1{font-size:44px}
+  #hero .settle h1{font-size:44px}
   #portfolio{padding:72px 0}
   .tabs{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));column-gap:6px;padding:0 10px}
   .tab{min-height:56px;padding:8px 0;font-size:10px;letter-spacing:.08em;line-height:1.35}
@@ -282,7 +301,7 @@ footer .wash{position:absolute;inset:0;background:linear-gradient(180deg,#0A0A0A
     <img src="assets/hero-green.jpg" srcset="assets/hero-green-1200.jpg 1200w, assets/hero-green.jpg 2400w" sizes="100vw"
        alt="Model in a sculpted cream satin jacket with beaded collar against a green backdrop" fetchpriority="high">
   </picture>
-  <p class="kicker label">Fashion photography</p>
+  <h1 class="kicker label">Fashion · Portraits · Campaigns · Creative direction</h1>
   <div class="settle">
     <p>Campaigns, collections, and the days that matter. Israel, and wherever you need.</p>
   </div>
